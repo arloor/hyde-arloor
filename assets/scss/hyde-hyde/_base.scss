@@ -25,6 +25,8 @@
 
 html {
 	-webkit-text-size-adjust: 100%; // for iOS
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
 	box-direction: normal;
 	font-family: $root-font-family;
 	font-size: $small-device-font-size;
