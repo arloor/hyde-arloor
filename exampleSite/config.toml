@@ -1,6 +1,6 @@
 ## Basic Configuration
 baseurl = "https://example.com/"
-languageCode = "en"
+locale = "en"
 hasCJKLanguage = true
 
 title = "Title"
